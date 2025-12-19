@@ -1,0 +1,5 @@
+{
+  "name": "Excel AI Refiner",
+  "description": "A powerful utility to upload Excel files, select specific sheets, and use Gemini AI to clean, restructure, and transform your data before exporting to CSV.",
+  "requestFramePermissions": []
+}
